@@ -21,9 +21,9 @@ const SKILLS = [
 
 // Placeholder projects. Replace them, and set image/repo/live to real URLs.
 const PROJECTS = [
-  { title: "Aspire University", description: "A website for Aspire University, showcasing its programs and services.", tech: ["HTML", "CSS", "JavaScript"], image: "uni.png", repo: "https://itx-awxis.github.io/Demo-University-Website/", live: "https://itx-awxis.github.io/Demo-University-Website/", sample: true },
-  { title: "Harbor Light Hotel", description: "A website for Harbor Light Hotel, showcasing its amenities and services.", tech: ["WordPress"], image: "hotel.png", repo: "https://itx-awxis.github.io/AICT-Project/", live: "https://itx-awxis.github.io/AICT-Project/", sample: true },
-  { title: "Explore Pakistan", description: "A website for exploring the beauty of Pakistan.", tech: ["WordPress"], image: "explore-pakistan.png", repo: "https://itx-awxis.github.io/explore-pakistan/", live: "https://itx-awxis.github.io/explore-pakistan/", sample: true }
+  { title: "Aspire University", description: "A website for Aspire University, showcasing its programs and services.", tech: ["HTML", "CSS", "JavaScript"], image: "uni.PNG", repo: "https://itx-awxis.github.io/Demo-University-Website/", live: "https://itx-awxis.github.io/Demo-University-Website/", sample: true },
+  { title: "Harbor Light Hotel", description: "A website for Harbor Light Hotel, showcasing its amenities and services.", tech: ["WordPress"], image: "hotel.PNG", repo: "https://itx-awxis.github.io/AICT-Project/", live: "https://itx-awxis.github.io/AICT-Project/", sample: true },
+  { title: "Explore Pakistan", description: "A website for exploring the beauty of Pakistan.", tech: ["WordPress"], image: "explore-pakistan.PNG", repo: "https://itx-awxis.github.io/explore-pakistan/", live: "https://itx-awxis.github.io/explore-pakistan/", sample: true }
 ];
 
 // Blog posts. To add one, copy an object, change the slug (unique, no spaces) and write your text.
